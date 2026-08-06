@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine Love Letter</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>❤️ Valentine Love Letter ❤️</h1>
+
+<div class="container">
+
+  <div class="envelope" id="envelope">
+
+    <div class="letter">
+
+      <img src="photo.jpg" class="photo">
+
+      <h2>I Love You ❤️</h2>
+
+      <p>
+        You are my happiness,<br>
+        my smile and my forever love.
+      </p>
+
+    </div>
+
+    <div class="front"></div>
+
+    <div class="top"></div>
+
+  </div>
+
+</div>
+
+<div class="buttons">
+  <button onclick="openLetter()">OPEN</button>
+  <button onclick="closeLetter()">CLOSE</button>
+</div>
+
+<div id="hearts"></div>
+
+</body>
+</html>
